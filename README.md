@@ -287,6 +287,7 @@ Thanks for stopping by!
 | [0200-number-of-islands](https://github.com/edvt-exe/leetcode-explained/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/edvt-exe/leetcode-explained/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/edvt-exe/leetcode-explained/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/edvt-exe/leetcode-explained/tree/master/2076-process-restricted-friend-requests) |
 ## Two Pointers
 |  |
 | ------- |
@@ -694,6 +695,7 @@ Thanks for stopping by!
 | ------- |
 | [0133-clone-graph](https://github.com/edvt-exe/leetcode-explained/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/edvt-exe/leetcode-explained/tree/master/0207-course-schedule) |
+| [2076-process-restricted-friend-requests](https://github.com/edvt-exe/leetcode-explained/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
