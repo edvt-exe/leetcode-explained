@@ -461,6 +461,7 @@ Thanks for stopping by!
 | [0350-intersection-of-two-arrays-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/edvt-exe/leetcode-explained/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/edvt-exe/leetcode-explained/tree/master/0374-guess-number-higher-or-lower) |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/edvt-exe/leetcode-explained/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/edvt-exe/leetcode-explained/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/edvt-exe/leetcode-explained/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -746,6 +747,7 @@ Thanks for stopping by!
 | [0509-fibonacci-number](https://github.com/edvt-exe/leetcode-explained/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/edvt-exe/leetcode-explained/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/edvt-exe/leetcode-explained/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/edvt-exe/leetcode-explained/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/edvt-exe/leetcode-explained/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/edvt-exe/leetcode-explained/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -819,6 +821,7 @@ Thanks for stopping by!
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/edvt-exe/leetcode-explained/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/edvt-exe/leetcode-explained/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/edvt-exe/leetcode-explained/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Brute-Force Search
@@ -896,6 +899,7 @@ Thanks for stopping by!
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/edvt-exe/leetcode-explained/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -927,4 +931,20 @@ Thanks for stopping by!
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/edvt-exe/leetcode-explained/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/edvt-exe/leetcode-explained/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
