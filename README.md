@@ -69,6 +69,7 @@ Thanks for stopping by!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/edvt-exe/leetcode-explained/tree/master/0643-maximum-average-subarray-i) |
 | [0746-min-cost-climbing-stairs](https://github.com/edvt-exe/leetcode-explained/tree/master/0746-min-cost-climbing-stairs) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/edvt-exe/leetcode-explained/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/edvt-exe/leetcode-explained/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/edvt-exe/leetcode-explained/tree/master/1357-apply-discount-every-n-orders) |
@@ -139,6 +140,7 @@ Thanks for stopping by!
 | [0350-intersection-of-two-arrays-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/edvt-exe/leetcode-explained/tree/master/0424-longest-repeating-character-replacement) |
 | [1096-brace-expansion-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/edvt-exe/leetcode-explained/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/edvt-exe/leetcode-explained/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/edvt-exe/leetcode-explained/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -170,6 +172,7 @@ Thanks for stopping by!
 | [0435-non-overlapping-intervals](https://github.com/edvt-exe/leetcode-explained/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/edvt-exe/leetcode-explained/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/edvt-exe/leetcode-explained/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/edvt-exe/leetcode-explained/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -222,6 +225,7 @@ Thanks for stopping by!
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/edvt-exe/leetcode-explained/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1143-longest-common-subsequence](https://github.com/edvt-exe/leetcode-explained/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/edvt-exe/leetcode-explained/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/edvt-exe/leetcode-explained/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/edvt-exe/leetcode-explained/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/edvt-exe/leetcode-explained/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -287,6 +291,7 @@ Thanks for stopping by!
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/edvt-exe/leetcode-explained/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/edvt-exe/leetcode-explained/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/edvt-exe/leetcode-explained/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/edvt-exe/leetcode-explained/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2076-process-restricted-friend-requests](https://github.com/edvt-exe/leetcode-explained/tree/master/2076-process-restricted-friend-requests) |
@@ -573,6 +578,7 @@ Thanks for stopping by!
 | [0637-average-of-levels-in-binary-tree](https://github.com/edvt-exe/leetcode-explained/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/edvt-exe/leetcode-explained/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/edvt-exe/leetcode-explained/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/edvt-exe/leetcode-explained/tree/master/1267-count-servers-that-communicate) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/edvt-exe/leetcode-explained/tree/master/2331-evaluate-boolean-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/edvt-exe/leetcode-explained/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -601,6 +607,7 @@ Thanks for stopping by!
 | [0637-average-of-levels-in-binary-tree](https://github.com/edvt-exe/leetcode-explained/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/edvt-exe/leetcode-explained/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1096-brace-expansion-ii](https://github.com/edvt-exe/leetcode-explained/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/edvt-exe/leetcode-explained/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/edvt-exe/leetcode-explained/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
